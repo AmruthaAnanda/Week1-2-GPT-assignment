@@ -5,10 +5,12 @@ with open("chainlit.md", "r") as file:
     chainlit_md_content = file.read()
 @cl.on_chat_start
 async def on_chat_start():
+    cl.user_session.set("chat_history", [])
     await cl.Message(content=chainlit_md_content).send()
+
 @cl.on_message
 async def main(message: cl.Message):
-    
+    messages = cl.user_session.get("chat_history", [])
     
     # Check if the message contains an image
     if message.elements:
@@ -43,7 +45,8 @@ async def main(message: cl.Message):
     else:
            combined_message = imageanlyzed_and_askquestion("", message.content)
            await cl.Message(content=combined_message).send()
-
+    messages.append(message.content)
+    cl.user_session.set("chat_history", messages)
     # Handle text messages
     # messages.append({"role": "user", "content": message.content})
     # completion = ask_docquestion(messages)
@@ -51,6 +54,7 @@ async def main(message: cl.Message):
     
     # Send a response back to the user
     # await cl.Message(content=completion).send()
+
 
 
    
