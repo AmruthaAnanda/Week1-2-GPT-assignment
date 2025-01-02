@@ -13,5 +13,6 @@ Looking forward to hearing from you and your inputs! 😊
 ## Get started!
 To start please type Sairam!
 ಪ್ರಾರಂಭಿಸಲು ದಯವಿಟ್ಟು ಸಾಯಿರಾಮ್ ಎಂದು ಟೈಪ್ ಮಾಡಿ!
+ప్రారంభించడానికి దయచేసి సాయిరామ్ అని టైప్ చేయండి!
 आरंभ करने के लिए कृपया साईराम टाइप करें!
 
