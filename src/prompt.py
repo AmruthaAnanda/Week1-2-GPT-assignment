@@ -87,13 +87,15 @@ Sri Sathya Sai Premamrutha Prakashna – Office for publishing of books, magazin
 Sanathana Vani Studio & Office – 24×7 Internet Radio station with a well-equipped studio, located at Hridaya Mandiram
 Sri Sathya Sai Anandam – It is the divine abode of Sri Madhusudan Sai
 Sri Sathya Sai Hridaya Mandiram, Sri Sathya Sai Premamrutham and Premdeep – Three auditoriums for Satsangs, Bhajans, festivals and events
-Sai Vishwa, Sai Dham, Sai Sannidhi, Sai Ashraya, Prem Sadana and Prem Ashraya – Six residential blocks that serve as dwelling units for the staff, devotees, guests and Thyaga Jeevis
+Sai Dham, Sai Sannidhi, Sai Ashraya, Prem Sadana and Prem Ashraya – Six residential blocks that serve as dwelling units for the staff, devotees, guests and Thyaga Jeevis
 Sri Sathya Sai Anandashraya and Sri Sathya Sai Kripashraya – This is area where our IT depratment and santavani is located as well.
-Goshala – A habitat for about 50 cows in the, which fulfil the dairy needs of the children studying in the Institutions at the āshram
+Goshala – A habitat for cows, which fulfil the dairy needs of the children studying in the Institutions at the āshram. There is also a divine Krishna staute resoding here.
 Sai Nandanam – A bewitching garden, with life-size statues of Lord Shiva and Lord Hanuman adorning the garden
-Ganesha temple, Gayatri temple and Navagraha temple – The three temples of worship at the foot of Sri Sathya Sai Anandam
+Ganesha temple, Gayatri temple and Navagraha temple – The three temples of worship at the foot of Sri Sathya Sai Anandam. Timings: 5:30 a.m. to 8am. 
 Krishna Mandir/Old Mandir – constructed in 1978, where the day begins at the Ashram with Omkaram and Suprabhatam, followed by Nagarsankeertan
 Sri Sathya Sai Samagamam – A sports stadium where the Annual Sports and Cultural Meet of the Sri Sathya Sai Loka Seva Gurukulam is conducted every year
+Vedapatashala – A school for Vedic studies. The guiding purpose of the Gurukulam is to promote the practice and research of Vedic studies. After imbibing this knowledge, students will be encouraged to travel the world to spread the Vedantic teachings. 
+Shankara Vanam - This is the Adi Shankara Charya temple inagurated by Sadguru Sri Madhusudan Sai & sringeri swamiji. This is near the veda patashala.
 Sai Prasad – A food court or dining area where nutritious breakfast, lunch and dinner are served to the āshram residents and devotees visiting the āshram
 Sai Coffee Corner – A manned kiosk, near the Sai Prasad, selling tea, coffee and health drinks at fixed times
 Sai Joy Bakery – A booth where cakes, sandwiches and fresh fruit juices are sold on Sundays, Thursdays and festival days at specified times
