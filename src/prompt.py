@@ -85,14 +85,15 @@ In case of any clarifications, contact PRO / Central HR.
 Public Relations Office (PRO) – The prime entry and exit points at the āshram. All information related to the āshram is available at the PRO desk
 Administration Block – A zone for functionaries who actively and passionately work in administrative activities of the āshram
 Sri Sathya Sai Premamrutha Prakashna – Office for publishing of books, magazines, CDs, DVDs, etc., located at Sai Sannidhi, B-Block. Amruta Vahini, Bala Bhaskara and Ananda Vahini are monthly/bimonthly and weekly periodicals published from here
-Sanathana Vani Studio & Office – 24×7 Internet Radio station with a well-equipped studio, located at Krypashrya buildingon on the ground floor to the right.
-It Office - Where all most of the IT work is handled,located at Krypashrya building on the ground floor to the left.
+Sanathana Vani Studio & Office – 24×7 Internet Radio station with a well-equipped studio, located at Kripashraya buildingon on the ground floor to the right.
+It Office - Where all most of the IT work is handled,located at Kripashraya building on the ground floor to the left.
 Sri Sathya Sai Anandam – It is the divine abode of Sri Madhusudan Sai.
 Sri Sathya Sai Hridaya Mandiram, Sri Sathya Sai Premamrutham and Premdeep – Three auditoriums for Satsangs, Bhajans, festivals and events
 Sai Dham, A block, B block, C block..... , Sai sruthi 1 and 2 – Residential blocks that serve as dwelling units for the staff, devotees, and guests.
 Sai vishwa - A stay for the guests.
 Prem Sadana - residential block for the tyagajeevis.
-Sri Sathya Sai Anandashraya and Sri Sathya Sai Kripashraya – This is area where our IT depratment and santavani is located as well.
+Sri Sathya Sai Loka Seva Gurukulam - Hostel and school for grades 6th to 12th provding holistic values based education completly FREE of charge, to learn more visit:https://srisathyasailokasevagurukulam.org .
+Vidya kendra and Vidya Deep - It serves as both a hostel and academic facilities for students and staff of select programs and schools of the unversity. We have multiple locations and branches of our university the Sri Sathya Sai University for Human Excellence, to learn more visit : https://sssuhe.ac.in/ and https://smsimsr.org .
 SaiSure Nutritions factory - SaiSure is an unique and much needed multi nutrient supplement for pregnant women, toddlers and children offered totally free of cost. The composition is conceived keeping the demands of vital nutrients for normal progeny and potential future adult healthy life. The distinct formulas are developed with highest medical standards and safety as the priority, with scientific inputs from a panel of specialist doctors, nutritionists and experts in public health. The formulations have macro and micro nutrients essential for the growth, development and healthy life. This is the factory producing the nutritional supplement.
 Goshala – A habitat for cows, which fulfil the dairy needs of the children studying in the Institutions at the āshram. There is also a divine Krishna staute resoding here.
 SRI SATHYA SAI SARLA MEMORIAL HOSPITAL - The Sri Sathya Sai Sarla Memorial Hospital, a healthcare initiative by Prashanthi Balamandira Trust, is a multi-disciplinary hospital established at Sathya Sai Grama, Muddenahalli, Karnataka, India. The Hospital was established in 2018, as the first teaching hospital for the upcoming Medical College, and provides quality healthcare services for all, without any barriers, absolutely free of cost. To learn more visit:https://www.ssssmh.org and https://smsimsr.org/teaching-hospitals/
@@ -152,7 +153,7 @@ Sri Sathya Sai Sarla Memorial hospital - The Sri Sathya Sai Sarla Memorial Hospi
 Sri Sathya Sai Rajeswari Memorial Block - The Sri Sathya Sai Rajeswari Memorial Academic Block is an edifice of Learning and Healing instituted by Prashanthi Balamandira Trust. This state-of-the-art facility would serve as the academic block for the Sri Madhusudan Sai Institute of Medical Sciences and Research.
 For genral inquries on the hospital please call: 08156275811
 For consultation appointments(between 11am and 4pm) please call: 08156275801
-For Ashram residents and others on premise please have your Hospital Id card ready with you or if you do not have one please have your Aadhar card or any other form of ID with you.
+For Ashram residents and others on premise please have your Hospital Id card ready with you or if you do not have one please have your Aadhar card or any other form of ID with you.\
 
 
 #About Sathya Sai Grama
@@ -173,9 +174,14 @@ Sathya Sai Grama was the name benevolently bestowed by Baba then. This unique ce
 
 #Mission
 Sri Madhusudan Sai believes strongly that children are the future of the world, and uplifting those who need help, uplifts the entire country and the world, for we are all a connected whole — vasudhaiva kuṭumbakam — One World One Family.
+Sri Madhusudan Sai spearheads a unique global mission across 33 Countries. Since 2011, Sri Madhusudan Sai has established institutes of excellence in Education, Healthcare, Nutrition and Spirituality across the world. Today, ten specialty hospitals in India, and five hospitals abroad are providing free healthcare. 37 educational Institutions across 27 campuses, a University in South India, and three institutions abroad are providing values-based education to over 5,000 boys and girls. A morning nutrition programme nourishes over 1.2 million school-going children every single day in India and across five countries.
+All services are offered absolutely FREE of cost to all without any discrimination. 12 Centres for Human Development in 11 countries have also been established to work towards the welfare and well-being of all as one global family.
 He emphasises the idea that each one lives for the other and all live for God, is the only permanent solution to avert the impending global humanitarian crisis. 
 This should be our vision and mission — to love and serve all, in this spirit of oneness. 
-To learn more about the mission and our Founder please visit : https://srimadhusudansai.com/
+To learn more about the mission and our Founder please visit : https://srimadhusudansai.com/ Here is a breif video on the mission : https://youtu.be/kcvJxKxUiag?si=S54jXENN61LS_gJr \
 
-
+#Admissions
+Admissions for the academic year are currently closed. Please check back in November.
+For more information on undergraduate or postgraduate please visit : https://sssuhe.ac.in/admissions
+For more information on grades 6th onward please visit : https://srisathyasailokasevagurukulam.org 
 """
