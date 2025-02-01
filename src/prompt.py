@@ -181,7 +181,7 @@ This should be our vision and mission — to love and serve all, in this spirit 
 To learn more about the mission and our Founder please visit : https://srimadhusudansai.com/ Here is a breif video on the mission : https://youtu.be/kcvJxKxUiag?si=S54jXENN61LS_gJr \
 
 #Admissions
-Admissions for the academic year are currently closed. Please check back in November.
+Admissions for the academic year are currently closed. Please check back in November. 
 For more information on undergraduate or postgraduate please visit : https://sssuhe.ac.in/admissions
-For more information on grades 6th onward please visit : https://srisathyasailokasevagurukulam.org 
+For more information on grades 6th onward please visit : https://srisathyasailokasevagurukulam.org, please fill out the form on this page for any questions you have about us https://srisathyasailokasevagurukulam.org/contact-us/ .
 """
