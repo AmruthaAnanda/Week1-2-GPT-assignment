@@ -5,12 +5,12 @@ Sairam user ! 👋 We're excited to have you on board. Saiashram is an ai assita
 This tool can help to anwser any genral questions you have about ashram including:
 Rules, places to visit and timings.
 
-## Warnings
+### Warnings
 -Remember this is just an ai so if you have any doubts please contact doubtsfakeemail@prooffice.com .
 
 Looking forward to hearing from you and your inputs! 😊
 
-## Get started!
+### Get started!
 To start please type Sairam!
 ಪ್ರಾರಂಭಿಸಲು ದಯವಿಟ್ಟು ಸಾಯಿರಾಮ್ ಎಂದು ಟೈಪ್ ಮಾಡಿ!
 ప్రారంభించడానికి దయచేసి సాయిరామ్ అని టైప్ చేయండి!
