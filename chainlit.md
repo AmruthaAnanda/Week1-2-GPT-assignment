@@ -1,4 +1,4 @@
-# Welcome to Sathya Sai Grama ai! 🙏🔱😀
+## Welcome to Sathya Sai Grama ai! 🙏🔱😀
 
 Sairam user ! 👋 We're excited to have you on board. Saiashram is an ai assitant to help anwser your ashram related questions for Sathya Sai grama ashram.
 
