@@ -1,71 +1,55 @@
 from openai import OpenAI
-import openai
-from src.prompt import system_instruction
+import asyncio
+from src.prompt import system_instruction  # Ensures system instruction stays consistent
+
 client = OpenAI()
 
-messages = [{"role":"system","content":system_instruction}]
+async def ask_docquestion(messages, model="gpt-4o", temperature=0):
+    """Asynchronously queries the LLM with user messages."""
+    try:
+        completion = await asyncio.to_thread(client.chat.completions.create, 
+            model=model,
+            messages=messages,
+            temperature=temperature
+        )
+        return completion.choices[0].message.content
+    except Exception as e:
+        return f"Error processing text question: {str(e)}"
 
-def ask_docquestion(messages, model="gpt-4o", temperature=0):
-    completion = client.chat.completions.create(
-        model=model,
-        messages=messages,
-        temperature=temperature
-    )
-     
-    return completion.choices[0].message.content
+async def analyze_image(base64_image_url, model="gpt-4o", temperature=0):
+    """Asynchronously analyzes an image using the LLM."""
+    try:
+        completion = await asyncio.to_thread(client.chat.completions.create, 
+            model=model,
+            messages=[{"role": "user", "content": [
+                {"type": "text", "text": "Analyze this image and provide a detailed description."}, 
+                {"type": "image_url", "image_url": {"url": base64_image_url}}
+            ]}],
+            temperature=temperature
+        )
+        return completion.choices[0].message.content
+    except Exception as e:
+        return f"Error analyzing image: {str(e)}"
 
-def analyze_image(base64_image_url, model="gpt-4o" , temperature=0):
-     completion = client.chat.completions.create(
-        model=model,
-        messages=[{"role":"user","content":[{"type":"text", "text":"Anylze the image."}, 
-                                      {
-                                          "type": "image_url",
-                                           "image_url":{
-                                               "url": base64_image_url,
-                                           }
-                                      }]}],
-        temperature=temperature
-    )
-     return completion.choices[0].message.content
- 
- 
-def imageanlyzed_and_askquestion(base64_image_url, text, model="gpt-4o", temperature=0):
-    print(f"base64_image_url: {base64_image_url}")
+async def imageanlyzed_and_askquestion(base64_image_url, text, user_session, model="gpt-4o", temperature=0):
+    """Handles both image analysis and text-based questioning asynchronously."""
+
+    messages = user_session.get("chat_history", [{"role": "system", "content": system_instruction}])
+    image_analysis_response = ""
+
+    # Process image if present
     if base64_image_url:
-        image_analyzed = analyze_image(base64_image_url, model, temperature),
-        # messages.append({"role":"assistant", "content": {"type": "text", "text": image_analyzed}})
-        print(f"image_analyzed: {image_analyzed}")
-    else: 
-          image_analyzed = ""
-          print(f"image_analyzed: {image_analyzed}")
-    # messages.append({"role":"user", "content":text})
-    if not isinstance(image_analyzed, str):
-        image_analyzed = str(image_analyzed)
-   
-    messages.append({"role":"assistant", "content": image_analyzed})
-    messages.append({"role":"user","content": f"The image text is: {image_analyzed} + The regular text is: {text} " })
-    print(f"userquestion: {text}")
-    doc_question_anwser = ask_docquestion(messages, model, temperature)
-    print(f"anwserquestion: {doc_question_anwser}")
-    
-    
-    combined_message = f"{doc_question_anwser}"
-    return combined_message
- 
- 
- 
-# def analyze_image(image_url,model="gpt-4o", temperature=0 ):
-#      completion = client.chat.completions.create(
-#         model=model,
-#         messages=messages,
-#         temperature=temperature
-#     )
-    
-# async def process_image_with_openai(image_data):
-#     response = await openai.ChatCompletion.create(
-#         images= [image_data],
-#         model="image-alpha-001",
-#     )
-#     return response['data']
-    
-  
+        image_analysis_response = await analyze_image(base64_image_url, model, temperature)
+        messages.append({"role": "assistant", "content": f"Image Analysis: {image_analysis_response}"})
+
+    # Combine text question with image analysis if applicable
+    user_query = f"{text}\n\n(Image Analysis: {image_analysis_response})" if image_analysis_response else text
+    messages.append({"role": "user", "content": user_query})
+
+    # Get final response
+    final_answer = await ask_docquestion(messages, model, temperature)
+
+    # Update session history
+    user_session.set("chat_history", messages)
+
+    return final_answer
