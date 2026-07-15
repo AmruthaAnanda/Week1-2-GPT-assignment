@@ -1,8 +1,8 @@
-## Welcome to Sathya Sai Grama ai! 🙏🔱😀
+## Welcome to ai chatbot! 
 
-Sairam user ! 👋 We're excited to have you on board. Saiashram is an ai assitant to help anwser your ashram related questions for Sathya Sai grama ashram.
+Sairam user ! 👋 We're excited to have you on board. This is an ai assitant to help anwser your ____ related questions for ___.
 
-This tool can help to anwser any genral questions you have about ashram including:
+This tool can help to anwser any genral questions you have about ____ including:
 Rules, places to visit and timings.
 
 ### Warnings

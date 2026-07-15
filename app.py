@@ -4,7 +4,7 @@ import base64
 import asyncio
 from src.prompt import system_instruction  # Keeps system instruction (languages) consistent
 
-with open("chainlit.md", "r") as file:
+with open("chainlit.md", "r",encoding="utf-8") as file:
     chainlit_md_content = file.read()
 
 @cl.on_chat_start
